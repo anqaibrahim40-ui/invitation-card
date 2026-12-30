@@ -1,0 +1,26 @@
+body{
+    background-image: url(background\ .jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 800px;
+}
+#class{
+    width: 300px;
+    border-radius: 5%;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    margin-top: 150px;
+    width: -100px;
+    height: 400px;
+}
+.wish{
+    background-color: rgba(235, 226, 226, 0.106);
+    text-align: center;
+    border-radius: 3%;
+    padding: 50px;
+    margin-left: 15px;
+    width:700px;
+    height:300px ;
+}
